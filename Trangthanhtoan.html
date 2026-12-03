@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thanh toán - Bánh Mì Việt Nam</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <header class="header">
+      <a href="index.html" class="logo">BÁNH MÌ <span>VIỆT NAM</span></a>
+      <nav class="navbar">
+        <a href="index.html">Trang chủ</a>
+        <a href="product.html">Sản phẩm</a>
+        <a href="about.html">Giới thiệu</a>
+        <a href="contact.html">Liên hệ</a>
+        <a href="admin.html">Quản trị</a>
+      </nav>
+      <a href="cart.html" class="cart-link">
+        🛒 Giỏ hàng (<span class="cart-count">0</span>)
+      </a>
+    </header>
+
+    <section class="page-banner">
+      <h1>THANH TOÁN</h1>
+      <p>Hoàn tất thông tin để đặt hàng</p>
+    </section>
+
+    <main class="section checkout-container">
+      <form id="checkoutForm">
+        <h2>THÔNG TIN KHÁCH HÀNG</h2>
+
+        <label>Họ và tên</label>
+        <input
+          type="text"
+          id="customerName"
+          required
+          placeholder="Nhập họ và tên"
+        />
+
+        <label>Số điện thoại</label>
+        <input
+          type="tel"
+          id="customerPhone"
+          required
+          placeholder="Nhập số điện thoại"
+        />
+
+        <label>Địa chỉ nhận hàng</label>
+        <textarea
+          id="customerAddress"
+          required
+          placeholder="Nhập địa chỉ nhận hàng"
+        ></textarea>
+
+        <label>Ghi chú</label>
+        <textarea
+          id="customerNote"
+          placeholder="Ghi chú cho cửa hàng"
+        ></textarea>
+
+        <h2>PHƯƠNG THỨC THANH TOÁN</h2>
+
+        <label>
+          <input type="radio" name="payment" value="Tiền mặt" checked />
+          Thanh toán khi nhận hàng
+        </label>
+
+        <label>
+          <input type="radio" name="payment" value="Chuyển khoản" />
+          Chuyển khoản
+        </label>
+
+        <div id="checkoutSummary"></div>
+
+        <button type="submit" class="btn">XÁC NHẬN ĐẶT HÀNG</button>
+      </form>
+    </main>
+
+    <footer class="footer">
+      <h2>BÁNH MÌ <span>VIỆT NAM</span></h2>
+    </footer>
+  </body>
+</html>
